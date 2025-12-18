@@ -1,0 +1,259 @@
+{
+  "quiz_title": "DevOps Deep Practice Question Bank (200)",
+  "questions": [
+    {
+      "question": "A development team frequently finishes features on time, but releases are delayed because operations must manually configure servers for each deployment. Which DevOps principle would MOST effectively reduce this delay?",
+      "answers": [
+        "Increase manual documentation for operations",
+        "Optimize flow by automating environment provisioning",
+        "Delay releases until all features are complete",
+        "Separate development and operations responsibilities"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "A company releases software once every three months because deployments are risky and difficult to roll back. Which DevOps practice directly addresses this risk?",
+      "answers": [
+        "Reducing testing scope",
+        "Using Blue-Green deployment strategies",
+        "Avoiding automation",
+        "Increasing approval checkpoints"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "After introducing CI, a team notices build failures immediately after code merges. Why is this considered a positive outcome in DevOps?",
+      "answers": [
+        "It slows down development",
+        "It exposes integration problems early",
+        "It increases manual work",
+        "It prevents frequent releases"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "A DevOps team encourages developers to deploy small changes frequently rather than large feature bundles. What is the PRIMARY benefit of this approach?",
+      "answers": [
+        "Higher infrastructure costs",
+        "Reduced risk and easier rollback",
+        "Slower feedback from users",
+        "Increased system downtime"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "A system performs well during unit testing but fails under real user traffic. Which testing type should have caught this issue?",
+      "answers": [
+        "Unit testing",
+        "Performance testing",
+        "Linting",
+        "Smoke testing"
+      ],
+      "correct_answer_index": 1
+    },
+
+    {
+      "question": "A QA team validates application behavior without knowing how the internal code is written. Which testing approach are they using?",
+      "answers": [
+        "White-box testing",
+        "Black-box testing",
+        "Static code analysis",
+        "Mutation testing"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "Developers write automated tests before writing implementation code. What is the PRIMARY advantage of this approach?",
+      "answers": [
+        "Faster deployment",
+        "Clearer requirements and early defect detection",
+        "Reduced need for CI",
+        "Elimination of system testing"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "A team detects production issues by monitoring logs, metrics, and real user behavior. Which DevOps concept does this represent?",
+      "answers": [
+        "Shift-left testing",
+        "Shift-right testing",
+        "Waterfall validation",
+        "Manual QA"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "An organization wants to prevent configuration drift across environments. Which DevOps practice best supports this goal?",
+      "answers": [
+        "Manual server configuration",
+        "Infrastructure as Code",
+        "Delayed deployments",
+        "Single environment testing"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "Why is automated testing essential for Continuous Integration?",
+      "answers": [
+        "It removes developers from testing",
+        "It ensures every code change is validated consistently",
+        "It replaces monitoring tools",
+        "It eliminates production incidents"
+      ],
+      "correct_answer_index": 1
+    },
+
+    {
+      "question": "A company experiences downtime during deployments because old and new versions overlap unpredictably. Which deployment strategy would best minimize this risk?",
+      "answers": [
+        "Rolling deployment",
+        "Blue-Green deployment",
+        "Big bang deployment",
+        "Manual deployment"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "A new feature is released to only 10% of users while metrics are monitored closely. What is the PRIMARY purpose of this strategy?",
+      "answers": [
+        "Reduce infrastructure cost",
+        "Limit the blast radius of potential failures",
+        "Increase deployment complexity",
+        "Avoid user feedback"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "Which characteristic MOST differentiates microservices from monolithic architectures?",
+      "answers": [
+        "Shared databases",
+        "Independent deployment and scaling",
+        "Single technology stack",
+        "Centralized codebase"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "A monolithic system becomes harder to scale as usage grows. Why does this happen?",
+      "answers": [
+        "Individual components cannot be scaled independently",
+        "Containers are unsupported",
+        "CI pipelines fail",
+        "Databases cannot be optimized"
+      ],
+      "correct_answer_index": 0
+    },
+    {
+      "question": "Why do microservices often require DevOps practices to succeed?",
+      "answers": [
+        "They reduce system complexity",
+        "They introduce operational complexity that requires automation",
+        "They eliminate monitoring needs",
+        "They work without CI/CD"
+      ],
+      "correct_answer_index": 1
+    },
+
+    {
+      "question": "A service sends a request and waits until a response is returned before continuing. What is the main drawback of this communication model?",
+      "answers": [
+        "Higher throughput",
+        "Tight coupling and reduced resilience",
+        "Lower latency",
+        "Improved scalability"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "An event-driven architecture allows services to continue operating even if some components are temporarily unavailable. Why?",
+      "answers": [
+        "Services communicate synchronously",
+        "Services are loosely coupled through asynchronous events",
+        "All services share a database",
+        "Events require immediate responses"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "Which scenario BEST illustrates the benefit of containerization?",
+      "answers": [
+        "Running multiple OS on one server",
+        "Ensuring consistent behavior across development and production",
+        "Replacing virtualization entirely",
+        "Eliminating dependency management"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "Why are containers considered more lightweight than virtual machines?",
+      "answers": [
+        "They use less storage by default",
+        "They share the host operating system kernel",
+        "They eliminate runtime libraries",
+        "They run without isolation"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "What role does a container registry play in a DevOps workflow?",
+      "answers": [
+        "Running containers",
+        "Storing and distributing container images",
+        "Monitoring application performance",
+        "Executing CI pipelines"
+      ],
+      "correct_answer_index": 1
+    },
+
+    {
+      "question": "Managing hundreds of containers manually becomes unmanageable. What problem does Kubernetes primarily solve?",
+      "answers": [
+        "Source code management",
+        "Automated container orchestration and scaling",
+        "Manual deployment approvals",
+        "Static configuration management"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "A system uses a Type 1 hypervisor instead of Type 2. What is the MAIN advantage?",
+      "answers": [
+        "Easier installation",
+        "Better performance due to direct hardware access",
+        "Lower security",
+        "Reduced isolation"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "Why is linting often enforced before code commits in DevOps teams?",
+      "answers": [
+        "To improve runtime performance",
+        "To catch syntax and style issues early",
+        "To replace unit testing",
+        "To monitor production logs"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "What insight does code coverage provide to a development team?",
+      "answers": [
+        "How many bugs exist in production",
+        "How much of the codebase is exercised by tests",
+        "How fast code executes",
+        "How often deployments fail"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "question": "Why is DevSecOps considered an evolution of DevOps?",
+      "answers": [
+        "It delays security until production",
+        "It integrates security throughout the entire SDLC",
+        "It removes the need for automation",
+        "It focuses only on infrastructure security"
+      ],
+      "correct_answer_index": 1
+    }
+  ]
+}
