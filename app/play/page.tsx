@@ -14,7 +14,7 @@ const PlayPage = () => {
   const [scorePop, setScorePop] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState<number | null>(null);
   const [isCorrect, setIsCorrect] = useState<boolean | null>(null);
-  const [timer, setTimer] = useState(20);
+  const [timer, setTimer] = useState(30);
 
   // Memoize the shuffled questions to prevent reshuffling on every render
   const shuffledQuestions = useMemo(() => {
@@ -55,7 +55,7 @@ const PlayPage = () => {
         const nextQuestionIndex = currentQuestionIndex + 1;
         if (nextQuestionIndex < questions.length) {
           setCurrentQuestionIndex(nextQuestionIndex);
-          setTimer(20);
+          setTimer(30);
           setSelectedAnswer(null);
           setIsCorrect(null);
           setGameState('ready');
@@ -93,7 +93,7 @@ const PlayPage = () => {
     setQuestions(newQuestions);
     setCurrentQuestionIndex(0);
     setScore(0);
-    setTimer(20);
+    setTimer(30);
     setSelectedAnswer(null);
     setIsCorrect(null);
     setGameState('ready');
@@ -137,7 +137,7 @@ const PlayPage = () => {
         if (!questions[currentQuestionIndex]) return null;
         const currentQuestion = questions[currentQuestionIndex];
         const circumference = 2 * Math.PI * 40;
-        const strokeDashoffset = circumference - (timer / 20) * circumference;
+        const strokeDashoffset = circumference - (timer / 30) * circumference;
 
         return (
           <div className="flex flex-col h-full p-4">
@@ -233,7 +233,7 @@ const PlayPage = () => {
     <div className="min-h-screen bg-gradient-to-br from-purple-800 to-indigo-900 text-white animate-background-pan">
       <main className="h-screen relative">{renderGameState()}</main>
       {(gameState === 'question' || gameState === 'feedback') && (
-        <footer className="absolute bottom-0 left-0 w-full bg-black bg-opacity-20 p-3 flex justify-between text-base md:text-xl">
+        <footer className="absolute bottom-0 left-0 w-full bg-black bg-opacity-30 p-3 flex justify-between text-base md:text-xl">
           <span>Question {currentQuestionIndex + 1} / {questions.length}</span>
           <span className="font-bold">Score: {score}</span>
         </footer>
